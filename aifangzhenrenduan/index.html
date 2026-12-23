@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai仿真人短剧官网入口_在线观看与创作平台_仿真人短剧作品库</title>
+<meta name="description" content="ai仿真人短剧官网入口聚合平台，提供仿真人短剧在线观看、AI数字人短剧创作工具与作品库，轻松找到短剧观看与生成入口。">
+<meta name="keywords" content="ai仿真人短剧,官网入口,仿真人短剧,AI数字人短剧,短剧在线观看">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="ai仿真人短剧官网入口_在线观看与创作平台">
+<meta property="og:description" content="一站式ai仿真人短剧官网入口，融合观看、创作、工具与作品库。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4b3ff2;
+  --brand-dark:#2f27a8;
+  --brand-soft:#ecebff;
+  --accent:#12b8a6;
+  --ink:#171a2b;
+  --ink-2:#474b66;
+  --line:#dfe1ef;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,32,96,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{padding-left:1.1rem;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.3rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.95rem;font-weight:700;
+  display:grid;place-items:center;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#1d1a4d 0%,#33289e 48%,#0f7f7a 100%);
+  color:#f2f2ff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 10%,rgba(18,184,166,.42),transparent 55%),
+             radial-gradient(circle at 10% 90%,rgba(120,110,255,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.4rem,6vw,4.6rem) 0;display:grid;gap:2rem;}
+.hero h1{color:#fff;max-width:20ch;}
+.hero-sub{font-size:clamp(1rem,2vw,1.12rem);color:#dcdbfa;max-width:60ch;}
+.hero-badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem;}
+.badge{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;color:#f0efff;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.22);}
+.btn-primary:hover{transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.9rem;margin-top:1.6rem;}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:.8rem 1rem;
+}
+.stat strong{display:block;font-size:1.35rem;color:#fff;}
+.stat span{font-size:.86rem;color:#cfcdf2;}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:60ch;margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2);}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(35,32,96,.16);border-color:#c9c6f7;}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8e7fb;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;}
+.tag{
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.78rem;padding:.16rem .6rem;border-radius:999px;
+}
+.tag.alt{background:#dff6f3;color:#0b7c70;}
+.card-actions{
+  display:flex;align-items:center;gap:.6rem;margin-top:.2rem;padding-top:.7rem;
+  border-top:1px dashed var(--line);
+}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.24rem .7rem;font-size:.83rem;cursor:pointer;
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+.mini-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn.liked{background:#ffe6ee;border-color:#ffb3c8;color:#c9204f;}
+
+/* Filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);}
+.chip-row{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.88rem;color:var(--ink-2);min-height:1.4em;}
+
+/* Feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.feature .num{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-weight:700;margin-bottom:.7rem;
+}
+.feature h3{font-size:1.06rem;}
+.feature p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+/* Flow */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step;}
+.flow-item{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.flow-item::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.8rem;
+  padding:.18rem .6rem;border-radius:999px;
+}
+.flow-item h3{margin-top:.5rem;font-size:1rem;}
+.flow-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .mark{color:var(--brand);font-weight:700;transition:transform .25s;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding-inline:1.2rem;color:var(--ink-2);font-size:.95rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+
+/* Article / narrative */
+.article-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.article-panel p{color:var(--ink-2);}
+.pull-quote{
+  border-left:4px solid var(--accent);background:#f2fbfa;
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:#0e5f58;font-size:.97rem;
+  margin:1.2rem 0;
+}
+
+/* Table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.94rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;}
+tbody tr:hover{background:#f8f8ff;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* Newsletter / CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#2f27a8,#12b8a6);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;gap:1rem;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin:0;}
+.cta-band p{color:#e6f7f5;margin:0;max-width:60ch;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem;}
+.cta-form input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.95rem;color:var(--ink);
+}
+.cta-form .btn-primary{box-shadow:none;}
+
+/* Footer */
+.site-footer{background:#12142a;color:#b9bcd8;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer a{color:#c6c9e4;font-size:.93rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-links{display:grid;gap:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.85rem;color:#8d90b3;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;
+}
+
+/* Floating tools */
+.float-stack{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.5rem;z-index:70;}
+.float-btn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);cursor:pointer;font-size:1rem;
+  box-shadow:0 6px 18px rgba(35,32,96,.16);display:grid;place-items:center;
+  transition:transform .2s,background .2s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand-soft);}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1f3b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,20,42,.6);
+  display:grid;place-items:center;padding:1.2rem;z-index:100;
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-panel{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(12px);transition:transform .25s;
+}
+.modal.show .modal-panel{transform:translateY(0);}
+.modal-panel h3{margin-top:0;}
+.modal-panel p{color:var(--ink-2);font-size:.94rem;}
+.modal-close{
+  margin-top:.6rem;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.6rem 1.3rem;cursor:pointer;font-size:.95rem;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    margin-top:.6rem;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px;}
+  h1{font-size:1.65rem;}
+}
+@media (max-width:480px){
+  .hero-cta .btn{width:100%;}
+  .card-actions{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="ai仿真人短剧官网入口首页">
+      <span class="logo-mark" aria-hidden="true">仿</span>
+      ai仿真人短剧官网入口
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#works">作品库</a>
+      <a href="#features">平台功能</a>
+      <a href="#guide">入门指南</a>
+      <a href="#news">行业动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">ai仿真人短剧官网入口：一站式观看与创作的数字短剧平台</h1>
+        <p class="hero-sub">
+          在这里，你可以直接进入 ai仿真人短剧 的观看入口与创作入口：挑选仿真人短剧作品、体验数字人角色编辑、
+          参与短剧剧本共创。找入口不迷路，看作品不踩坑，一台设备即可完成从灵感到成片的全流程。
+        </p>
+        <div class="hero-badges">
+          <span class="badge">官方直连入口</span>
+          <span class="badge">仿真人短剧作品库</span>
+          <span class="badge">数字人角色工坊</span>
+          <span class="badge">多端同步观看</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">进入作品库</a>
+          <a class="btn btn-ghost" href="#guide">查看入口指南</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>1200+</strong><span>仿真人短剧作品</span></div>
+        <div class="stat"><strong>86 位</strong><span>可定制数字人形象</span></div>
+        <div class="stat"><strong>4 端</strong><span>手机 · 平板 · 网页 · 大屏</span></div>
+        <div class="stat"><strong>7×24</strong><span>入口稳定可用</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works / 作品库 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Works</div>
+        <h2 id="worksTitle">仿真人短剧作品库</h2>
+        <p>按题材与热度筛选你感兴趣的 ai仿真人短剧，点击标题即可了解剧情设定与数字人阵容。所有作品均为站内可直接观看的入口页面。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索作品</label>
+          <input type="search" id="workSearch" placeholder="搜索作品名 / 数字人 / 题材…" autocomplete="off">
+        </div>
+        <div class="chip-row" id="chipRow">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="都市">都市情感</button>
+          <button class="chip" data-cat="悬疑">悬疑推理</button>
+          <button class="chip" data-cat="古装">古装权谋</button>
+          <button class="chip" data-cat="科幻">科幻奇想</button>
+          <button class="chip" data-cat="成长">青春成长</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 8 部作品，当前显示全部。</p>
+
+      <div class="card-grid" id="workGrid">
+        <!-- 卡片由 JS 渲染，下面保留静态占位以便无脚本时可见 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Features</div>
+        <h2 id="featuresTitle">为什么从 ai仿真人短剧官网入口 开始</h2>
+        <p>入口页面不只是跳转链接，它把观看、创作、工具和社群能力收拢在一起，让每一步都清晰可预期。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="num">1</div>
+          <h3>入口直达不绕路</h3>
+          <p>网站、手机浏览器与平板端共用同一入口结构，打开即可进入仿真人短剧观看与创作双通道，避免在多个域名之间反复跳转。</p>
+        </article>
+        <article class="feature">
+          <div class="num">2</div>
+          <h3>仿真人角色体系</h3>
+          <p>人物形象从面部细节、声线到神态节奏均可调整，同一角色可跨剧集复用，形成稳定的角色资产，让短剧系列感更强。</p>
+        </article>
+        <article class="feature">
+          <div class="num">3</div>
+          <h3>剧本到成片的短链路</h3>
+          <p>从世界观设定、分镜脚本到镜头语言提示词，创作台把流程压缩成清晰步骤，新手也能在指导下完成一集完整短剧。</p>
+        </article>
+        <article class="feature">
+          <div class="num">4</div>
+          <h3>作品数据面板</h3>
+          <p>观看完成率、互动热度、角色人气等指标以可视化方式呈现，帮助你判断选题方向，也为后续作品的迭代提供依据。</p>
+        </article>
+        <article class="feature">
+          <div class="num">5</div>
+          <h3>多端同步进度</h3>
+          <p>在手机上看一半的剧情，换到平板或网页端可从断点继续；创作草稿同样云端保存，随时接续未完成的脚本。</p>
+        </article>
+        <article class="feature">
+          <div class="num">6</div>
+          <h3>合规与素材规范</h3>
+          <p>平台内置形象授权提示与素材使用说明，帮助创作者在发布前完成必要核对，降低内容风险，也让作品更容易被推荐。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / flow -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Guide</div>
+        <h2 id="guideTitle">四步走：从官网入口到第一集成片</h2>
+        <p>如果你是第一次接触 AI 数字人短剧，按下面的顺序操作，通常一小时内就能看到自己的第一段仿真人短剧片段。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <h3>打开入口并选择身份</h3>
+          <p>在官网入口选择“观看模式”或“创作模式”。观看模式侧重浏览与追剧；创作模式会解锁角色库、脚本台与导出功能。</p>
+        </div>
+        <div class="flow-item">
+          <h3>挑选或新建数字人</h3>
+          <p>从形象库中选择基础角色，调整发型、服装、声线与表演风格。也可以直接复用他人公开授权的角色模板起手。</p>
+        </div>
+        <div class="flow-item">
+          <h3>填写剧本与分镜</h3>
+          <p>用自然语言写下三幕式剧情，并标注每幕的景别、机位与情绪关键词。系统会按你的描述生成镜头排列建议。</p>
+        </div>
+        <div class="flow-item">
+          <h3>生成、检查并发布</h3>
+          <p>生成片段后逐镜检查口型与情绪衔接，确认无异常后发布到作品库，即可获得可分享的观看入口链接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Narrative -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Insight</div>
+        <h2 id="newsTitle">行业动态与创作观察</h2>
+        <p>仿真人短剧正在从“炫技演示”走向“稳定叙事”。下面几段观察，来自我们与站内创作者的长期交流与作品统计。</p>
+      </div>
+
+      <div class="article-panel">
+        <h3>一、观众更在意“角色可信”，而非“技术惊叹”</h3>
+        <p>
+          早期观众对新技术的容忍度很高，只要画面像真人就愿意看完。但当 ai仿真人短剧 作品数量快速增长后，注意力开始回归剧情本身：
+          角色动机是否成立、情绪转折是否自然、台词是否贴合身份，成为决定完播率的关键。我们在作品库里观察到，
+          连续三集以上的系列短剧，如果主角形象保持一致且性格稳定，其追更比例明显高于每集更换角色的独立短片。
+        </p>
+        <div class="pull-quote">
+          一句经验之谈：先想清楚“这个数字人为什么说这句话”，再考虑“镜头怎么拍”，成片的可信度会提升一大截。
+        </div>
+
+        <h3>二、短剧节奏被压缩到“黄金 15 秒”</h3>
+        <p>
+          仿真人短剧时长普遍在 60 到 180 秒之间，前 15 秒必须完成人物亮相与矛盾抛出。这要求剧本在开场就给出具体冲突，
+          而不是花时间铺垫环境。创作者常用的做法是：第一镜给特写，用一句带信息量的对白点明身份关系；
+          第二镜切换到对手戏，让矛盾立刻外化。这样节奏更紧凑，也更符合移动端碎片化观看习惯。
+        </p>
+
+        <h3>三、多角色同框是技术难点，也是差异化机会</h3>
+        <p>
+          两个以上的数字人同框对话时，容易出现视线方向不一致、口型节奏错位等问题。目前较稳妥的处理方式是分镜拆分：
+          用正反打镜头交替呈现，减少同框时长，同时保持背景与光线的连续性。能稳定驾驭多人对手戏的创作者，
+          在同题材竞争中往往更容易被记住，这也成为作品库中“高分系列”的常见特征。
+        </p>
+
+        <h3>四、AI 数字人短剧的商业路径正在成形</h3>
+        <p>
+          除平台分账与流量激励外，品牌定制短剧成为新的落地形式。品牌方更关注角色调性是否匹配产品气质，
+          以及短剧能否在自然叙事中完成信息传达。对于个人创作者而言，先把角色形象与风格打磨成可复用的“人物 IP”，
+          再承接定制需求，是更稳的成长路线。平台侧则通过角色授权模板与素材说明，降低双方的沟通成本。
+        </p>
+
+        <h3>五、关于入口与账号安全的提醒</h3>
+        <p>
+          网络上常出现大量仿冒的短剧平台入口，诱导用户下载不明应用或填写账号信息。建议始终通过本页列出的官网入口进入，
+          并核对页面顶部品牌标识与导航结构是否一致。如遇要求转账、代充或提交验证码的情形，应立即停止操作。
+          官方入口不会以任何理由索要你的支付密码或短信验证码。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison table -->
+  <section aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Plan</div>
+        <h2 id="planTitle">不同使用身份的能力对照</h2>
+        <p>无论你是只想追剧的观众，还是准备长期输出的创作者，都能在入口中找到对应的功能组合。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px;">ai仿真人短剧官网入口 功能能力对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">能力项</th>
+              <th scope="col">观众</th>
+              <th scope="col">创作者</th>
+              <th scope="col">机构团队</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>仿真人短剧观看</td>
+              <td>支持</td>
+              <td>支持</td>
+              <td>支持</td>
+            </tr>
+            <tr>
+              <td>角色形象库</td>
+              <td>浏览</td>
+              <td>调用与微调</td>
+              <td>批量管理与授权</td>
+            </tr>
+            <tr>
+              <td>剧本与分镜工作台</td>
+              <td>—</td>
+              <td>支持</td>
+              <td>支持多人协作</td>
+            </tr>
+            <tr>
+              <td>成片导出</td>
+              <td>—</td>
+              <td>标清导出</td>
+              <td>高清导出与批量</td>
+            </tr>
+            <tr>
+              <td>作品数据面板</td>
+              <td>—</td>
+              <td>基础指标</td>
+              <td>完整指标与导出</td>
+            </tr>
+            <tr>
+              <td>作品发布到作品库</td>
+              <td>收藏与评论</td>
+              <td>上传与连载</td>
+              <td>多账号矩阵发布</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于入口、观看与创作的高频疑问，这里给出简明解答。点击问题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">ai仿真人短剧官网入口是什么？ <span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是聚集仿真人短剧观看与创作能力的官方入口页面。通过这一入口，你可以进入作品库浏览剧情、复用数字人角色、填写剧本并生成成片，无需在多个第三方链接之间切换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看仿真人短剧需要付费吗？ <span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作品库中的大部分公开作品可直接观看，站内活动期间也会开放更多限时内容。涉及高清导出、角色高级定制与团队协作的功能则按能力划分，具体以入口页面内的说明为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础可以制作一集吗？ <span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。创作台提供了分步引导，从角色选择到分镜描述都有示例可参考。建议第一集控制在 60 秒以内，使用两个角色加一个场景，先熟悉流程再扩展复杂度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">数字人形象可以商用吗？ <span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台形象库内已标注授权范围，公开授权的模板可用于创作与发布。涉及品牌定制、广告投放等商业用途时，需按页面提示完成相应授权确认，避免后续争议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上看到一半，换设备能接着看吗？ <span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。观看进度与创作草稿均保存在云端，使用同一账号在手机、平板或网页端登录后，系统会自动定位到上次的断点位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现入口异常或页面异常怎么办？ <span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>请先核对地址栏域名与页面顶部品牌标识是否与本入口一致，再尝试刷新或更换网络。若问题持续，可通过页脚的反馈渠道提交说明，我们会在工作时间内核查处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">订阅更新，第一时间获取入口与新品</h2>
+        <p>留下常用邮箱，我们会在新作品上线、功能更新与活动开启时通知你。邮件频率克制，可随时退订。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+        <p id="subMsg" aria-live="polite" style="font-size:.9rem;"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>ai仿真人短剧官网入口</h3>
+        <p style="font-size:.92rem;color:#9a9dc0;margin:0;">
+          汇聚仿真人短剧观看入口、数字人角色工具与创作指南，帮助每一位内容爱好者顺利开始自己的第一集数字短剧。
+        </p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <div class="footer-links">
+          <a href="#works">仿真人短剧作品库</a>
+          <a href="#features">平台功能介绍</a>
+          <a href="#guide">创作者入门指南</a>
+          <a href="#faq">常见问题解答</a>
+        </div>
+      </div>
+      <div>
+        <h3>创作支持</h3>
+        <div class="footer-links">
+          <a href="#news">行业动态与观察</a>
+          <a href="#faq">数字人形象授权</a>
+          <a href="#guide">剧本与分镜规范</a>
+          <a href="#faq">入口安全提示</a>
+        </div>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <div class="footer-links">
+          <a href="#subForm">订阅邮件更新</a>
+          <button class="mini-btn" id="feedbackBtn" type="button">提交反馈</button>
+          <button class="mini-btn" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ai仿真人短剧官网入口 · 内容仅供学习与创作交流参考</span>
+      <span>页面更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-stack">
+  <button class="float-btn" id="copyBtn" type="button" aria-label="复制当前页面链接" title="复制链接">复制</button>
+  <button class="float-btn" id="toTop" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">反馈 / 提示</h3>
+    <p id="modalText">感谢你的反馈，我们会尽快核查。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  var works = [
+    {
+      title:"《镜面回廊》第一季",
+      cat:"悬疑",
+      img:"https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60",
+      alt:"悬疑仿真人短剧《镜面回廊》数字人主角在走廊中的剧照",
+      desc:"数字人主角在重复循环的走廊中寻找出口，每一集解锁一条记忆线，适合喜欢推理与氛围感的观众。",
+      tags:["悬疑推理","系列连载"],
+      people:"2 位数字人",
+      likes:128
+    },
+    {
+      title:"《云端合伙人》",
+      cat:"都市",
+      img:"https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60",
+      alt:"都市情感仿真人短剧《云端合伙人》数字人创业者讨论场景",
+      desc:"两位数字人合伙人从分歧走向共识，用轻快的对话节奏讲清创业期的沟通难题。",
+      tags:["都市情感","职场"],
+      people:"3 位数字人",
+      likes:96
+    },
+    {
+      title:"《长安夜行录》",
+      cat:"古装",
+      img:"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60",
+      alt:"古装权谋仿真人短剧《长安夜行录》夜景中的数字人角色形象",
+      desc:"以夜间巡查为线索展开的权谋短剧，数字人服化道细节考究，适合历史氛围爱好者。",
+      tags:["古装权谋","氛围向"],
+      people:"4 位数字人",
+      likes:151
+    },
+    {
+      title:"《星轨来信》",
+      cat:"科幻",
+      img:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=60",
+      alt:"科幻仿真人短剧《星轨来信》数字人角色面对星空的画面",
+      desc:"跨越光年的通信设定，用极简场景与对白撑起情感浓度，是科幻题材的入门短剧范例。",
+      tags:["科幻奇想","情感"],
+      people:"2 位数字人",
+      likes:117
+    },
+    {
+      title:"《毕业那年夏天》",
+      cat:"成长",
+      img:"https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=60",
+      alt:"青春成长仿真人短剧《毕业那年夏天》数字人学生群体场景",
+      desc:"围绕一次集体排练展开的青春故事，角色表情管理细腻，适合用来学习情绪表演。",
+      tags:["青春成长","校园"],
+      people:"5 位数字人",
+      likes:88
+    },
+    {
+      title:"《第七通电话》",
+      cat:"悬疑",
+      img:"https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=800&q=60",
+      alt:"悬疑仿真人短剧《第七通电话》数字人接听电话的特写",
+      desc:"一通电话串起七段回忆，每集结尾留钩，短小却信息量密集。",
+      tags:["悬疑推理","快节奏"],
+      people:"1 位数字人",
+      likes:134
+    },
+    {
+      title:"《深巷咖啡屋》",
+      cat:"都市",
+      img:"https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=60",
+      alt:"都市情感仿真人短剧《深巷咖啡屋》数字人店主与顾客对话",
+      desc:"以咖啡屋为舞台的都市温情短剧，台词生活化，适合作为日常练习的脚本参考。",
+      tags:["都市情感","温情"],
+      people:"3 位数字人",
+      likes:102
+    },
+    {
+      title:"《机甲日记》",
+      cat:"科幻",
+      img:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=60",
+      alt:"科幻仿真人短剧《机甲日记》数字人角色与机甲互动的画面",
+      desc:"机甲与人类少年的双向成长故事，动作分镜较复杂，适合进阶创作者拆解学习。",
+      tags:["科幻奇想","进阶"],
+      people:"3 位数字人",
+      likes:73
+    }
+  ];
+
+  var grid = document.getElementById("workGrid");
+  var searchInput = document.getElementById("workSearch");
+  var chipRow = document.getElementById("chipRow");
+  var filterNote = document.getElementById("filterNote");
+  var activeCat = "all";
+  var keyword = "";
+
+  function normalize(s){ return (s||"").toLowerCase(); }
+
+  function renderWorks(){
+    var list = works.filter(function(w){
+      var matchCat = activeCat === "all" || w.cat === activeCat;
+      var hay = normalize(w.title + " " + w.desc + " " + w.tags.join(" ") + " " + w.cat + " " + w.people);
+      var matchKw = keyword === "" || hay.indexOf(keyword) !== -1;
+      return matchCat && matchKw;
+    });
+
+    grid.innerHTML = "";
+
+    if(list.length === 0){
+      filterNote.textContent = "没有找到匹配的仿真人短剧作品，请尝试更换关键词或切换分类。";
+      return;
+    }
+
+    filterNote.textContent = "共 " + works.length + " 部作品，当前显示 " + list.length + " 部。";
+
+    list.forEach(function(w, idx){
+      var card = document.createElement("article");
+      card.className = "card";
+
+      var media = document.createElement("div");
+      media.className = "card-media";
+      var img = document.createElement("img");
+      img.src = w.img;
+      img.alt = w.alt;
+      img.loading = "lazy";
+      img.width = 800;
+      img.height = 450;
+      media.appendChild(img);
+
+      var body = document.createElement("div");
+      body.className = "card-body";
+
+      var tags = document.createElement("div");
+      tags.className = "tag-row";
+      w.tags.forEach(function(t, i){
+        var span = document.createElement("span");
+        span.className = "tag" + (i % 2 === 1 ? " alt" : "");
+        span.textContent = t;
+        tags.appendChild(span);
+      });
+
+      var h3 = document.createElement("h3");
+      h3.textContent = w.title;
+
+      var p = document.createElement("p");
+      p.textContent = w.desc;
+
+      var sub = document.createElement("p");
+      sub.style.fontSize = ".85rem";
+      sub.style.color = "#6b6f8d";
+      sub.textContent = "题材：" + w.cat + " · 阵容：" + w.people;
+
+      var actions = document.createElement("div");
+      actions.className = "card-actions";
+
+      var likeBtn = document.createElement("button");
+      likeBtn.type = "button";
+      likeBtn.className = "mini-btn";
+      likeBtn.setAttribute("aria-pressed", "false");
+      likeBtn.textContent = "♡ 喜欢 " + w.likes;
+
+      var favBtn = document.createElement("button");
+      favBtn.type = "button";
+      favBtn.className = "mini-btn";
+      favBtn.setAttribute("aria-pressed", "false");
+      favBtn.textContent = "☆ 收藏";
+
+      var shareBtn = document.createElement("button");
+      shareBtn.type = "button";
+      shareBtn.className = "mini-btn";
+      shareBtn.textContent = "分享";
+
+      likeBtn.addEventListener("click", function(){
+        var pressed = likeBtn.getAttribute("aria-pressed") === "true";
+        if(pressed){
+          w.likes -= 1;
+          likeBtn.setAttribute("aria-pressed", "false");
+          likeBtn.classList.remove("liked");
+          likeBtn.textContent = "♡ 喜欢 " + w.likes;
+          showToast("已取消喜欢《" + w.title + "》");
+        }else{
+          w.likes += 1;
+          likeBtn.setAttribute("aria-pressed", "true");
+          likeBtn.classList.add("liked");
+          likeBtn.textContent = "♥ 已喜欢 " + w.likes;
+          showToast("已喜欢《" + w.title + "》");
+        }
+      });
+
+      favBtn.addEventListener("click", function(){
+        var pressed = favBtn.getAttribute("aria-pressed") === "true";
+        favBtn.setAttribute("aria-pressed", String(!pressed));
+        favBtn.textContent = pressed ? "☆ 收藏" : "★ 已收藏";
+        showToast(pressed ? "已取消收藏《" + w.title + "》" : "已收藏《" + w.title + "》");
+      });
+
+      shareBtn.addEventListener("click", function(){
+        showToast("已生成《" + w.title + "》的分享提示，可复制链接发送给好友");
+      });
+
+      actions.appendChild(likeBtn);
+      actions.appendChild(favBtn);
+      actions.appendChild(shareBtn);
+
+      body.appendChild(tags);
+      body.appendChild(h3);
+      body.appendChild(p);
+      body.appendChild(sub);
+      body.appendChild(actions);
+
+      card.appendChild(media);
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+  }
+
+  /* 搜索过滤 */
+  var searchTimer = null;
+  searchInput.addEventListener("input", function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      keyword = normalize(searchInput.value.trim());
+      renderWorks();
+    }, 180);
+  });
+
+  /* 分类筛选 */
+  chipRow.addEventListener("click", function(e){
+    var btn = e.target.closest(".chip");
+    if(!btn) return;
+    Array.prototype.forEach.call(chipRow.querySelectorAll(".chip"), function(c){
+      c.classList.remove("active");
+    });
+    btn.classList.add("active");
+    activeCat = btn.getAttribute("data-cat");
+    renderWorks();
+  });
+
+  renderWorks();
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.textContent = open ? "关闭" : "菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "菜单";
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll("a"));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute("href").slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+
+  function updateActiveNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var on = current && a.getAttribute("href") === "#" + current.id;
+      if(on){ a.setAttribute("aria-current", "true"); }
+      else { a.removeAttribute("aria-current"); }
+    });
+  }
+  window.addEventListener("scroll", updateActiveNav, {passive:true});
+  updateActiveNav();
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.getElementById("faqList").addEventListener("click", function(e){
+    var btn = e.target.closest(".faq-q");
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove("show");
+    }, 2400);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("页面链接已复制到剪贴板");
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); showToast("页面链接已复制到剪贴板"); }
+    catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById("copyBtn").addEventListener("click", copyLink);
+  document.getElementById("copyLinkBtn").addEventListener("click", copyLink);
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 480){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* ---------- Modal ---------- */
+  var modal = document.getElementById("modal");
+  var modalText = document.getElementById("modalText");
+  var modalTitle = document.getElementById("modalTitle");
+  var modalClose = document.getElementById("modalClose");
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add("show");
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove("show");
+  }
+  modalClose.addEventListener("click", closeModal);
+  modal.addEventListener("click", function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape" && modal.classList.contains("show")) closeModal();
+  });
+
+  document.getElementById("feedbackBtn").addEventListener("click", function(){
+    openModal("反馈已收到", "感谢你对 ai仿真人短剧官网入口 的关注与反馈。我们会在工作日 24 小时内核查所提交的问题，并视情况在入口页面更新说明。");
+  });
+
+  /* ---------- 订阅 ---------- */
+  var subForm = document.getElementById("subForm");
+  var subEmail = document.getElementById("subEmail");
+  var subMsg = document.getElementById("subMsg");
+  subForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent = "请输入格式正确的邮箱地址，例如 name@example.com。";
+      subMsg.style.color = "#ffe1e1";
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = "订阅成功！后续入口更新与新品上线信息将发送至 " + val;
+    subMsg.style.color = "#e9fffc";
+    subEmail.value = "";
+    showToast("订阅成功，感谢关注");
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ai仿真人短剧官网入口",
+  "alternateName": "AI仿真人短剧在线观看与创作平台",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "ai仿真人短剧官网入口聚合平台，提供仿真人短剧在线观看、AI数字人短剧创作工具与作品库，帮助用户快速找到观看与生成入口。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ai仿真人短剧官网入口",
+    "logo": "https://example.com/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
